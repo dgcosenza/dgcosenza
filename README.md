@@ -32,10 +32,11 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 - **Cryptographic provenance & attestations:** Keyless **Sigstore Cosign** OIDC signatures, signed **SPDX** and **CycloneDX** SBOM attestations, **SLSA Build Level 3** provenance (`actions/attest-build-provenance`), and signed GitHub Release checksums.
 - **Hardened base & runtime hygiene:** Digest-pinned `debian:13.8-slim` (auto-bumped by Renovate and daily CI), daily `--no-cache` rebuilds, CI-verified `HEALTHCHECK` on every published architecture (`linux/amd64` + `linux/arm64` wherever upstream supports ARM64), Hadolint, ShellCheck, Zizmor, Gitleaks, Dive efficiency gates (`>=95%`), OpenSSF Scorecard, and OpenSSF Best Practices.
 - **Identical multi-registry digests:** Published bit-for-bit identically across **Docker Hub** (`dgcosenza/<image>`), **GitHub Container Registry (GHCR)** (`ghcr.io/dgcosenza/<image>`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/<image>`).
+- **Open-source scope & licensing transparency:** All packaging is MIT-licensed; pure open-source upstream images (44 repos / 46 images) are explicitly separated from license-compliant proprietary-runtime wrappers (`mssql-fts`, `plex`) in [`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md).
 
 ## Container Image Catalog (46 Repositories · 48 Images)
 
-Live machine-readable status and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json)
+Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**266,056+** verified Docker Hub pulls · **751+** signed releases)
 
 | Image | Description | Arch | Daily CI | OpenSSF Best Practices | Pulls | Registries |
 | --- | --- | --- | --- | --- | --- | --- |
