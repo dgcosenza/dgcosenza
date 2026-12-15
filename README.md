@@ -16,7 +16,7 @@
 [![Base OS](https://img.shields.io/badge/base-Debian%2013%20(trixie--slim)-A81D33?logo=debian&logoColor=white)](https://dgcosenza.github.io/)
 [![Architectures](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-007ec6?logo=linux&logoColor=white)](https://dgcosenza.github.io/)
 [![Healthcheck](https://img.shields.io/badge/healthcheck-CI%20verified-brightgreen?logo=docker&logoColor=white)](https://dgcosenza.github.io/)
-[![Daily Rebuilds](https://img.shields.io/badge/rebuilds-daily%20--no--cache-2088FF?logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
+[![Daily Rebuilds](https://img.shields.io/badge/rebuilds-daily%20----no--cache-2088FF?logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
 [![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://dgcosenza.github.io/)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE)
 
@@ -36,7 +36,7 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 
 ## Container Image Catalog (62 Repositories · 70 Images)
 
-Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**270,366+** verified Docker Hub pulls · **767+** signed releases)
+Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**286,072+** verified Docker Hub pulls · **811+** signed releases)
 
 | Image | Description | Arch | Daily CI | OpenSSF Best Practices | Pulls | Registries |
 | --- | --- | --- | --- | --- | --- | --- |
