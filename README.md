@@ -1,7 +1,9 @@
 # Daniel G. Cosenza — FNX Labs
 
+[![FNX Labs](https://img.shields.io/badge/FNX%20Labs-fnxlabs.net.ar-00a8e8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/)
 [![FNX Labs Container Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fsummary.json&logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Catalog CI](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fci.json&logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
+[![Docker Hub](https://img.shields.io/badge/Docker%20Hub-71%20hardened%20images-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/u/dgcosenza)
 [![GHCR Mirror](https://img.shields.io/badge/GHCR-identical%20signed%20digests-181717?logo=github&logoColor=white)](https://github.com/dgcosenza?tab=packages)
 [![GitLab Registry](https://img.shields.io/badge/GitLab%20Registry-identical%20signed%20digests-FC6D26?logo=gitlab&logoColor=white)](https://gitlab.com/dgcosenza/containers/container_registry)
 [![Website](https://img.shields.io/badge/website-danielcosenza.com-1d4ed8)](https://danielcosenza.com/)
@@ -21,7 +23,7 @@
 [![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://dgcosenza.github.io/)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE)
 
-Infrastructure Engineer, SRE, and DevOps practitioner at **FNX Labs**, maintaining a suite of **63 public repositories (71 published container images)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification.
+Infrastructure Engineer, SRE, and DevOps practitioner at [**FNX Labs**](https://www.fnxlabs.net.ar/), maintaining a suite of **63 public repositories (71 published container images)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification.
 
 Maintainer attribution across all projects: **Daniel G. Cosenza from FNX Labs**.
 
