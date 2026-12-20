@@ -20,6 +20,7 @@
 [![Architectures](https://img.shields.io/badge/arch-amd64%20%7C%20arm64-007ec6?logo=linux&logoColor=white)](https://dgcosenza.github.io/)
 [![Healthcheck](https://img.shields.io/badge/healthcheck-CI%20verified-brightgreen?logo=docker&logoColor=white)](https://dgcosenza.github.io/)
 [![Daily Rebuilds](https://img.shields.io/badge/rebuilds-daily%20----no--cache-2088FF?logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 [![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://dgcosenza.github.io/)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE)
 
@@ -35,6 +36,7 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 - **Cryptographic provenance & attestations:** Keyless **Sigstore Cosign** OIDC signatures, signed **SPDX** and **CycloneDX** SBOM attestations, **SLSA Build Level 3** provenance (`actions/attest-build-provenance`), and signed GitHub Release checksums.
 - **Hardened base & runtime hygiene:** Digest-pinned `debian:13.8-slim` (auto-bumped by Renovate and daily CI), daily `--no-cache` rebuilds, CI-verified `HEALTHCHECK` on every published architecture (`linux/amd64` + `linux/arm64` wherever upstream supports ARM64), Hadolint, ShellCheck, Zizmor, Gitleaks, Dive efficiency gates (`>=95%`), OpenSSF Scorecard, and OpenSSF Best Practices.
 - **Identical multi-registry digests:** Published bit-for-bit identically across **Docker Hub** (`dgcosenza/<image>`), **GitHub Container Registry (GHCR)** (`ghcr.io/dgcosenza/<image>`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/<image>`).
+- **Predictable image retention & weekly cleanup:** Floating/series tags (`latest`, `11.8`, `12.3`, `8.4`, `8`, etc.) and GitHub Releases (SBOMs/checksums/SLSA bundles) are kept **indefinitely**; current + 2 previous upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14 per track) and `sha-*` tags & unreferenced layers for **14 days** (min 7 per track), pruned automatically every Sunday (`03:00–04:55 UTC`). Full policy: **[`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)** · **[dgcosenza.github.io/#retention-policy](https://dgcosenza.github.io/#retention-policy)** · [`retention-policy.json`](https://dgcosenza.github.io/retention-policy.json).
 - **Open-source scope & licensing transparency:** All packaging is MIT-licensed; pure open-source upstream images (61 repos / 69 images) are explicitly separated from license-compliant proprietary-runtime wrappers (`mssql-fts`, `plex`) in [`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md).
 
 ## Container Image Catalog (63 Repositories · 71 Images)
