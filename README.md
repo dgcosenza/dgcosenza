@@ -41,7 +41,7 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 
 ## Container Image Catalog (63 Repositories · 71 Images)
 
-Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**346,546+** verified Docker Hub pulls · **1,136+** signed releases)
+Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**370,439+** verified Docker Hub pulls · **1,203+** signed releases)
 
 | Image | Description | Arch | Daily CI | Rootless | OpenSSF Best Practices | Pulls | Registries |
 | --- | --- | --- | --- | --- | --- | --- | --- |
