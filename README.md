@@ -1,6 +1,7 @@
 # Daniel G. Cosenza — FNX Labs
 
 [![FNX Labs](https://img.shields.io/badge/FNX%20Labs-fnxlabs.net.ar-00a8e8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/)
+[![Consulting: FNX Labs](https://img.shields.io/badge/consulting-FNX%20Labs-0ea5e9?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/#contact)
 [![FNX Labs Container Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fsummary.json&logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Catalog CI](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fci.json&logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-71%20hardened%20images-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/u/dgcosenza)
@@ -11,6 +12,7 @@
 
 [![OpenSSF Best Practices](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fbest-practices.json)](https://dgcosenza.github.io/)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dgcosenza/dgcosenza/badge)](https://scorecard.dev/viewer/?uri=github.com/dgcosenza/dgcosenza)
+[![CodeQL SAST](https://github.com/dgcosenza/dgcosenza/actions/workflows/codeql.yml/badge.svg)](https://github.com/dgcosenza/dgcosenza/actions/workflows/codeql.yml)
 [![Trivy + Grype](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fcves.json&logo=trivy&logoColor=white)](https://dgcosenza.github.io/)
 [![Supply Chain](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fsupply-chain.json)](https://dgcosenza.github.io/)
 [![Rootless Runtime](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Frootless.json&logo=linux&logoColor=white)](https://dgcosenza.github.io/)
@@ -24,7 +26,7 @@
 [![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://dgcosenza.github.io/)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE)
 
-Infrastructure Engineer, SRE, and DevOps practitioner at [**FNX Labs**](https://www.fnxlabs.net.ar/), maintaining a suite of **63 public repositories (71 published container images)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification.
+Infrastructure Engineer, SRE, and DevSecOps practitioner at [**FNX Labs**](https://www.fnxlabs.net.ar/), maintaining **63 public repositories (71 published container images · 377,421+ Docker Hub pulls · 1,238+ signed releases)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification, alongside **3,770+ deep technical engineering articles** at [**danielcosenza.com**](https://danielcosenza.com/).
 
 Maintainer attribution across all projects: **Daniel G. Cosenza from FNX Labs**.
 
@@ -39,9 +41,18 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 - **Predictable image retention & weekly cleanup:** Floating/series tags (`latest`, `11.8`, `12.3`, `8.4`, `8`, etc.) and GitHub Releases (SBOMs/checksums/SLSA bundles) are kept **indefinitely**; current + 2 previous upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14 per track) and `sha-*` tags & unreferenced layers for **14 days** (min 7 per track), pruned automatically every Sunday (`03:00–04:55 UTC`). Full policy: **[`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)** · **[dgcosenza.github.io/#retention-policy](https://dgcosenza.github.io/#retention-policy)** · [`retention-policy.json`](https://dgcosenza.github.io/retention-policy.json).
 - **Open-source scope & licensing transparency:** All packaging is MIT-licensed; pure open-source upstream images (61 repos / 69 images) are explicitly separated from license-compliant proprietary-runtime wrappers (`mssql-fts`, `plex`) in [`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md).
 
+## Consulting, Custom Hardened Images & Advisory
+
+Available through [**FNX Labs**](https://www.fnxlabs.net.ar/#contact) for remote infrastructure, DevSecOps, and container supply-chain engagements:
+
+- **Custom Zero-CVE Container Pipelines:** Source-built multi-arch (`amd64`/`arm64`) Debian 13 or `scratch` images with blocking Trivy + Grype SBOM gates, keyless Sigstore Cosign OIDC signing, SLSA Build Level 3 provenance, and multi-registry digest parity.
+- **CI/CD & OpenSSF Supply-Chain Hardening:** SHA-pinned GitHub Actions, least-privilege token architecture, Zizmor/CodeQL/Gitleaks/Hadolint/ShellCheck automation, Renovate digest pinning, and OpenSSF Scorecard / Best Practices readiness.
+- **Linux Systems, SRE & Cloud Edge Engineering:** Production Linux hardening, Cloudflare edge/WAF/DNSSEC/Zero Trust architecture, reverse proxies (NGINX/Caddy/Traefik), observability, and reproducible Infrastructure as Code.
+- **Get in touch:** [**Contact FNX Labs**](https://www.fnxlabs.net.ar/#contact) · [**Technical Blog**](https://danielcosenza.com/) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/)
+
 ## Container Image Catalog (63 Repositories · 71 Images)
 
-Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**370,439+** verified Docker Hub pulls · **1,203+** signed releases)
+Live machine-readable status, adoption metrics, and verification commands: **[dgcosenza.github.io](https://dgcosenza.github.io/)** · [`catalog.json`](https://dgcosenza.github.io/catalog.json) · **[`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md)** (**377,421+** verified Docker Hub pulls · **1,238+** signed releases)
 
 | Image | Description | Arch | Daily CI | Rootless | OpenSSF Best Practices | Pulls | Registries |
 | --- | --- | --- | --- | --- | --- | --- | --- |
