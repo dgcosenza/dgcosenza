@@ -1,7 +1,8 @@
 # Daniel G. Cosenza — FNX Labs
 
 [![FNX Labs](https://img.shields.io/badge/FNX%20Labs-fnxlabs.net.ar-00a8e8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/)
-[![Consulting: FNX Labs](https://img.shields.io/badge/consulting-FNX%20Labs-0ea5e9?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/#contact)
+[![Commercial SLA & Sprints](https://img.shields.io/badge/commercial%20SLA-FNX%20Labs-1d4ed8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/#services)
+[![Immutable Mirrors](https://img.shields.io/badge/immutable%20mirrors-12--24m%20retention-0ea5e9?logo=docker&logoColor=white)](https://dgcosenza.github.io/#commercial)
 [![FNX Labs Container Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fsummary.json&logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Catalog CI](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fci.json&logo=githubactions&logoColor=white)](https://dgcosenza.github.io/)
 [![Docker Hub](https://img.shields.io/badge/Docker%20Hub-73%20hardened%20images-2496ED?logo=docker&logoColor=white)](https://hub.docker.com/u/dgcosenza)
@@ -41,14 +42,25 @@ Every container repository in the [FNX Labs Container Image Catalog](https://dgc
 - **Predictable image retention & weekly cleanup:** Floating/series tags (`latest`, `11.8`, `12.3`, `8.4`, `8`, etc.) and GitHub Releases (SBOMs/checksums/SLSA bundles) are kept **indefinitely**; current + 2 previous upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14 per track) and `sha-*` tags & unreferenced layers for **14 days** (min 7 per track), pruned automatically every Sunday (`03:00–04:55 UTC`). Full policy: **[`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)** · **[dgcosenza.github.io/#retention-policy](https://dgcosenza.github.io/#retention-policy)** · [`retention-policy.json`](https://dgcosenza.github.io/retention-policy.json).
 - **Open-source scope & licensing transparency:** All packaging is MIT-licensed; pure open-source upstream images (63 repos / 71 images) are explicitly separated from license-compliant proprietary-runtime wrappers (`mssql-fts`, `plex`) in [`IMPACT.md`](https://github.com/dgcosenza/dgcosenza/blob/main/IMPACT.md).
 
-## Consulting, Custom Hardened Images & Advisory
+## Commercial Engineering, Custom Hardened Images & Sponsorship
 
-Available through [**FNX Labs**](https://www.fnxlabs.net.ar/#contact) for remote infrastructure, DevSecOps, and container supply-chain engagements:
+All 65 public container repositories remain **MIT-licensed and free to pull forever**. For teams requiring multi-year digest immutability, guaranteed CVE response SLAs, or fixed-scope security engineering without vendor lock-in, commercial engagements and sponsorship are delivered through [**FNX Labs**](https://www.fnxlabs.net.ar/#services):
 
-- **Custom Zero-CVE Container Pipelines:** Source-built multi-arch (`amd64`/`arm64`) Debian 13 or `scratch` images with blocking Trivy + Grype SBOM gates, keyless Sigstore Cosign OIDC signing, SLSA Build Level 3 provenance, and multi-registry digest parity.
-- **CI/CD & OpenSSF Supply-Chain Hardening:** SHA-pinned GitHub Actions, least-privilege token architecture, Zizmor/CodeQL/Gitleaks/Hadolint/ShellCheck automation, Renovate digest pinning, and OpenSSF Scorecard / Best Practices readiness.
-- **Linux Systems, SRE & Cloud Edge Engineering:** Production Linux hardening, Cloudflare edge/WAF/DNSSEC/Zero Trust architecture, reverse proxies (NGINX/Caddy/Traefik), observability, and reproducible Infrastructure as Code.
-- **Get in touch:** [**Contact FNX Labs**](https://www.fnxlabs.net.ar/#contact) · [**Technical Blog**](https://danielcosenza.com/) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/)
+### Container Catalog Commercial Tiers & Mirrors
+
+| Tier | Rate | Scope & Guarantees | Action |
+| --- | --- | --- | --- |
+| **Community** | **Free (MIT)** | 65 repos / 73 images on Docker Hub, GHCR & GitLab · `latest` forever · 30-day rolling snapshot retention | [Browse Catalog](https://dgcosenza.github.io/) |
+| **Team Immutable Mirror** | **`$99/mo`** | Private OCI mirror retaining pinned `@sha256:...` digests for **12–24 months** (bridging the 30-day public pruning window in [`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)) + proactive CVE & breaking-change advisories | [Request Mirror](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Team%20Immutable%20Mirror%20%28%2499%2Fmo%29) |
+| **Custom Hardened Image SLA** | **`$450/mo`** | Dedicated multi-arch (`amd64`/`arm64`) hardened builds for **up to 3 images** in your stack, **`<48h` critical CVE rebuild SLA**, and audit-ready SPDX/CycloneDX SBOM & SLSA Build L3 bundles | [Inquire About SLA](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Custom%20Hardened%20Image%20SLA%20%28%24450%2Fmo%29) |
+
+### Fixed-Price B2B Engineering Sprints ([FNX Labs Services](https://www.fnxlabs.net.ar/#services))
+
+1. **Supply-Chain Hardening Sprint (`$2,900` fixed · 7–10 business days):** Harden up to **6 of your own production images** with rootless Debian 13 or `scratch` builds, blocking Trivy + Grype zero-fixable-CVE gates, keyless Sigstore Cosign OIDC signing, SPDX/CycloneDX SBOMs, and SLSA Build Level 3 provenance.
+2. **CI/CD & OpenSSF Security Sprint (fixed-price):** SHA-pinned GitHub Actions, least-privilege token architecture, Zizmor/CodeQL/Gitleaks/Hadolint/ShellCheck automation, Renovate digest pinning, and OpenSSF Scorecard / Best Practices readiness.
+3. **Linux Systems, SRE & Cloud Edge Sprint (fixed-price):** Production Linux hardening, Cloudflare edge/WAF/DNSSEC/Zero Trust architecture, reverse proxies (NGINX/Caddy/Traefik), observability, and reproducible Infrastructure as Code.
+
+- **Direct Commercial & Sponsorship Inquiries:** [**support@fnxlabs.net.ar**](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Commercial%20Support%20%26%20Sponsorship) · [**FNX Labs Services**](https://www.fnxlabs.net.ar/#services) · [**Catalog Commercial Tiers**](https://dgcosenza.github.io/#commercial) · [**Contact Form**](https://www.fnxlabs.net.ar/#contact) · [**Technical Blog**](https://danielcosenza.com/) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/)
 
 ## Container Image Catalog (65 Repositories · 73 Images)
 
