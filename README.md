@@ -1,6 +1,7 @@
-# Daniel G. Cosenza — FNX Labs
+# Daniel G. Cosenza - FNX Labs
 
 [![FNX Labs](https://img.shields.io/badge/FNX%20Labs-fnxlabs.net.ar-00a8e8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/)
+[![Ko-fi (PayPal)](https://img.shields.io/badge/Ko--fi-PayPal%20%26%20Card-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/dgcosenza)
 [![Commercial SLA & Sprints](https://img.shields.io/badge/commercial%20SLA-FNX%20Labs-1d4ed8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/#services)
 [![Immutable Mirrors](https://img.shields.io/badge/immutable%20mirrors-12--24m%20retention-0ea5e9?logo=docker&logoColor=white)](https://dgcosenza.github.io/#commercial)
 [![FNX Labs Container Catalog](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fsummary.json&logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
@@ -27,7 +28,9 @@
 [![Renovate Enabled](https://img.shields.io/badge/renovate-enabled-1A1F6C?logo=renovate&logoColor=white)](https://dgcosenza.github.io/)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE)
 
-Infrastructure Engineer, SRE, and DevSecOps practitioner at [**FNX Labs**](https://www.fnxlabs.net.ar/), maintaining **65 public repositories (73 published container images · 377,421+ Docker Hub pulls · 1,240+ signed releases)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification, alongside **3,770+ deep technical engineering articles** at [**danielcosenza.com**](https://danielcosenza.com/).
+**IT Professional • SysAdmin • SRE • DevSecOps • Containers • Geek • Retro Gamer**
+
+Principal SRE, SysAdmin, and DevSecOps engineer at [**FNX Labs**](https://www.fnxlabs.net.ar/), maintaining **65 public repositories (73 published container images · 377,421+ Docker Hub pulls · 1,240+ signed releases)** built daily from official upstream sources on digest-pinned **Debian 13 (`trixie-slim`)** with end-to-end supply-chain verification, alongside **3,770+ deep technical engineering articles** at [**danielcosenza.com**](https://danielcosenza.com/).
 
 Maintainer attribution across all projects: **Daniel G. Cosenza from FNX Labs**.
 
@@ -51,16 +54,21 @@ All 65 public container repositories remain **MIT-licensed and free to pull fore
 | Tier | Rate | Scope & Guarantees | Action |
 | --- | --- | --- | --- |
 | **Community** | **Free (MIT)** | 65 repos / 73 images on Docker Hub, GHCR & GitLab · `latest` forever · 30-day rolling snapshot retention | [Browse Catalog](https://dgcosenza.github.io/) |
-| **Team Immutable Mirror** | **`$99/mo`** | Private OCI mirror retaining pinned `@sha256:...` digests for **12–24 months** (bridging the 30-day public pruning window in [`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)) + proactive CVE & breaking-change advisories | [Request Mirror](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Team%20Immutable%20Mirror%20%28%2499%2Fmo%29) |
+| **Team Immutable Mirror** | **`$99/mo`** | Private OCI mirror retaining pinned `@sha256:<digest>` manifests for **12–24 months** (bridging the 30-day public pruning window in [`RETENTION.md`](https://github.com/dgcosenza/dgcosenza.github.io/blob/main/RETENTION.md)) + proactive CVE & breaking-change advisories | [Request Mirror](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Team%20Immutable%20Mirror%20%28%2499%2Fmo%29) |
 | **Custom Hardened Image SLA** | **`$450/mo`** | Dedicated multi-arch (`amd64`/`arm64`) hardened builds for **up to 3 images** in your stack, **`<48h` critical CVE rebuild SLA**, and audit-ready SPDX/CycloneDX SBOM & SLSA Build L3 bundles | [Inquire About SLA](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Custom%20Hardened%20Image%20SLA%20%28%24450%2Fmo%29) |
 
 ### Fixed-Price B2B Engineering Sprints ([FNX Labs Services](https://www.fnxlabs.net.ar/#services))
 
-1. **Supply-Chain Hardening Sprint (`$2,900` fixed · 7–10 business days):** Harden up to **6 of your own production images** with rootless Debian 13 or `scratch` builds, blocking Trivy + Grype zero-fixable-CVE gates, keyless Sigstore Cosign OIDC signing, SPDX/CycloneDX SBOMs, and SLSA Build Level 3 provenance.
-2. **CI/CD & OpenSSF Security Sprint (fixed-price):** SHA-pinned GitHub Actions, least-privilege token architecture, Zizmor/CodeQL/Gitleaks/Hadolint/ShellCheck automation, Renovate digest pinning, and OpenSSF Scorecard / Best Practices readiness.
-3. **Linux Systems, SRE & Cloud Edge Sprint (fixed-price):** Production Linux hardening, Cloudflare edge/WAF/DNSSEC/Zero Trust architecture, reverse proxies (NGINX/Caddy/Traefik), observability, and reproducible Infrastructure as Code.
+1. **Container Supply-Chain Hardening Sprint (`$2,900` USD fixed · 7–10 business days):** Harden up to **6 of your own production images** with rootless Debian 13 or `scratch` builds, blocking Trivy + Grype zero-fixable-CVE gates, keyless Sigstore Cosign OIDC signing, SPDX/CycloneDX SBOMs, and SLSA Build Level 3 provenance.
+2. **Cloudflare, Post-Quantum TLS & Email Zero-Trust Audit (`$1,600` USD fixed · 5 business days):** Up to 3 Cloudflare zones in 0-drift OpenTofu IaC, TLS 1.3 Post-Quantum (`X25519MLKEM768`), ECH, HSTS Preload, WAF/rate-limiting, Cloudflare Tunnels, and full SPF/DKIM/DMARC `p=reject` + DNSSEC.
+3. **Zero-Drift Linux / Proxmox Infrastructure Pack (`$3,800` USD fixed · 10–14 business days):** 3-node bare-metal/Proxmox/VPS idempotent Ansible (`0 drift`), OpenSSH 10.x hybrid PQC (`mlkem768x25519` + `ssh-mldsa44-ed25519`), systemd/sysctl hardening, automated backup restore drills, and a custom Rust health-probe CLI.
+4. **Stay Current SRE Retainer (`$750–$1,500` USD/mo):** Weekly Ansible & OpenTofu drift reports, proactive CVE & digest-pinned promotions, alert hygiene, and priority async senior SRE capacity.
 
-- **Direct Commercial & Sponsorship Inquiries:** [**support@fnxlabs.net.ar**](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Commercial%20Support%20%26%20Sponsorship) · [**FNX Labs Services**](https://www.fnxlabs.net.ar/#services) · [**Catalog Commercial Tiers**](https://dgcosenza.github.io/#commercial) · [**Contact Form**](https://www.fnxlabs.net.ar/#contact) · [**Technical Blog**](https://danielcosenza.com/) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/)
+### Payment & Sponsorship Options (100% Async by Email - No Calls)
+
+- **PayPal / Card (Ko-fi & USD Invoicing):** Sponsor directly via [**ko-fi.com/dgcosenza**](https://ko-fi.com/dgcosenza) (PayPal / Card) or pay Sprints and Retainers via direct PayPal USD invoice.
+- **Crypto (BNB Smart Chain - BEP20 only - USDC, USDT, BTC (BTCB), ADA):** `0x4B8b80F6718B3Fdf7a20B3F7884701877093EC51` *(send on BNB Smart Chain BEP20 network only; need a native BTC or native ADA address? Email `support@fnxlabs.net.ar`)*.
+- **Direct Inquiries & Profiles:** [**support@fnxlabs.net.ar**](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Commercial%20Support%20%26%20Sponsorship) · [**FNX Labs**](https://www.fnxlabs.net.ar/#services) · [**Container Catalog**](https://dgcosenza.github.io/#commercial) · [**danielcosenza.com**](https://danielcosenza.com/) · [**Ko-fi**](https://ko-fi.com/dgcosenza) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/) · [**X**](https://x.com/dgcosenza) · [**Reddit**](https://www.reddit.com/user/dgcosenza/) · [**Instagram**](https://www.instagram.com/dgcosenza/)
 
 ## Container Image Catalog (65 Repositories · 73 Images)
 
@@ -150,4 +158,4 @@ gh attestation verify oci://ghcr.io/dgcosenza/<image>@sha256:<digest> --owner dg
 
 ## License
 
-Profile documentation and governance workflows are licensed under the [MIT License](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
+Profile documentation and governance workflows are licensed under the [MIT License](https://github.com/dgcosenza/dgcosenza/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
