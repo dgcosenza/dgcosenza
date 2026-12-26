@@ -15,7 +15,7 @@ This document consolidates machine-verifiable adoption, maintenance, and supply-
 | Daily CI automation | **68 / 68 repos** | Automated daily `--no-cache` multi-arch builds ([live status](https://dgcosenza.github.io/catalog.json)) |
 | Zero fixable CVEs (all severities) | **68 / 68 (100%)** | Blocking Trivy + Grype (on Syft SPDX SBOM) gates |
 | Cryptographic signing & SLSA L3 | **68 / 68 (100%)** | Keyless Sigstore Cosign OIDC + `actions/attest-build-provenance` |
-| OpenSSF Best Practices Passing | **67 / 68** | Independently listed on `bestpractices.dev` (`wormhole-docker` queued for registration) |
+| OpenSSF Best Practices Passing | **68 / 68 (100%)** | Independently listed on `bestpractices.dev` |
 | Multi-arch (`amd64` + `arm64`) | **64 / 68 (94.1%)** | Remaining 4 are upstream `amd64`-only |
 
 ## Open-Source Scope & Licensing Transparency
