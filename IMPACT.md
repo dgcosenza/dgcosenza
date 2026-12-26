@@ -4,26 +4,26 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 This document consolidates machine-verifiable adoption, maintenance, and supply-chain security metrics across the public [FNX Labs Container Image Catalog](https://dgcosenza.github.io/). All figures below are derived directly from live public APIs (Docker Hub, GitHub Releases, OpenSSF Best Practices, OpenSSF Scorecard, and [`dgcosenza.github.io/catalog.json`](https://dgcosenza.github.io/catalog.json)).
 
-## Verified Adoption & Security Snapshot (2026-12-25 UTC)
+## Verified Adoption & Security Snapshot (2026-12-26 UTC)
 
 | Metric | Verified Value | Scope & Source |
 | --- | --- | --- |
-| Public container repositories | **67** | `dgcosenza/*-docker` on GitHub (MIT packaging) |
-| Published OCI container images | **75** | Identical digests on Docker Hub, GHCR & GitLab (`75/75` 3-way verified) |
-| Cumulative Docker Hub pulls | **428,804+** | Live Docker Hub API sum across all 75 images *(GHCR & GitLab pulls additional)* |
+| Public container repositories | **68** | `dgcosenza/*-docker` on GitHub (MIT packaging) |
+| Published OCI container images | **76** | Identical digests on Docker Hub, GHCR & GitLab (`76/76` 3-way verified) |
+| Cumulative Docker Hub pulls | **428,804+** | Live Docker Hub API sum across published images *(GHCR & GitLab pulls additional)* |
 | Signed GitHub Releases | **1,350+** | Release checksums + Cosign bundles + SPDX/CycloneDX SBOMs + SLSA L3 |
-| Daily CI automation | **67 / 67 repos** | Automated daily `--no-cache` multi-arch builds ([live status](https://dgcosenza.github.io/catalog.json)) |
-| Zero fixable CVEs (all severities) | **67 / 67 (100%)** | Blocking Trivy + Grype (on Syft SPDX SBOM) gates |
-| Cryptographic signing & SLSA L3 | **67 / 67 (100%)** | Keyless Sigstore Cosign OIDC + `actions/attest-build-provenance` |
-| OpenSSF Best Practices Passing | **67 / 67 (100%)** | Independently listed on `bestpractices.dev` |
-| Multi-arch (`amd64` + `arm64`) | **63 / 67 (94.0%)** | Remaining 4 are upstream `amd64`-only |
+| Daily CI automation | **68 / 68 repos** | Automated daily `--no-cache` multi-arch builds ([live status](https://dgcosenza.github.io/catalog.json)) |
+| Zero fixable CVEs (all severities) | **68 / 68 (100%)** | Blocking Trivy + Grype (on Syft SPDX SBOM) gates |
+| Cryptographic signing & SLSA L3 | **68 / 68 (100%)** | Keyless Sigstore Cosign OIDC + `actions/attest-build-provenance` |
+| OpenSSF Best Practices Passing | **67 / 68** | Independently listed on `bestpractices.dev` (`wormhole-docker` queued for registration) |
+| Multi-arch (`amd64` + `arm64`) | **64 / 68 (94.1%)** | Remaining 4 are upstream `amd64`-only |
 
 ## Open-Source Scope & Licensing Transparency
 
 Every repository in the catalog uses **MIT-licensed** packaging, automation, and security workflows while preserving upstream licenses and third-party notices (`LICENSE` + `THIRD-PARTY-NOTICES.md` + dual `packaging-MIT` / `upstream-<SPDX>` badges):
 
-- **Pure Open-Source Upstream Images (73 / 75 images · 408,003+ Docker Hub pulls · 95.1%):** Built from official open-source upstream releases (`MIT`, `Apache-2.0`, `PostgreSQL`, `BSD-2-Clause`, `BSD-3-Clause`, `MPL-2.0`, `EUPL-1.2`, `LGPL-3.0`, `GPL-2.0`, `GPL-3.0`, `AGPL-3.0`).
-- **License-Compliant Proprietary-Runtime Wrappers (2 / 75 images · 20,801 Docker Hub pulls · 4.9%):** [`mssql-fts-docker`](https://github.com/dgcosenza/mssql-fts-docker) (`Proprietary-EULA`) and [`plex-docker`](https://github.com/dgcosenza/plex-docker) (`Proprietary-ToS`) are explicitly labeled as MIT-licensed packaging wrappers around proprietary vendor runtimes so users and auditors can distinguish them immediately from open-source upstream images (and filterable via the **Pure OSS** filter on [dgcosenza.github.io](https://dgcosenza.github.io/)).
+- **Pure Open-Source Upstream Images (74 / 76 images · 408,003+ Docker Hub pulls · 95.1%):** Built from official open-source upstream releases (`MIT`, `Apache-2.0`, `PostgreSQL`, `BSD-2-Clause`, `BSD-3-Clause`, `MPL-2.0`, `EUPL-1.2`, `LGPL-3.0`, `GPL-2.0`, `GPL-3.0`, `AGPL-3.0`).
+- **License-Compliant Proprietary-Runtime Wrappers (2 / 76 images · 20,801 Docker Hub pulls · 4.9%):** [`mssql-fts-docker`](https://github.com/dgcosenza/mssql-fts-docker) (`Proprietary-EULA`) and [`plex-docker`](https://github.com/dgcosenza/plex-docker) (`Proprietary-ToS`) are explicitly labeled as MIT-licensed packaging wrappers around proprietary vendor runtimes so users and auditors can distinguish them immediately from open-source upstream images (and filterable via the **Pure OSS** filter on [dgcosenza.github.io](https://dgcosenza.github.io/)).
 
 ## Engineering & Supply-Chain Governance Standards
 
@@ -53,7 +53,7 @@ cosign verify \
 gh attestation verify oci://ghcr.io/dgcosenza/mariadb:latest --owner dgcosenza
 ```
 
-## Per-Image Adoption Breakdown (75 Published OCI Images)
+## Per-Image Adoption Breakdown (76 Published OCI Images)
 
 | # | Image | Source Repository | Upstream License | Scope | Latest Version | Docker Hub Pulls |
 | --- | --- | --- | --- | --- | --- | ---: |
@@ -128,15 +128,18 @@ gh attestation verify oci://ghcr.io/dgcosenza/mariadb:latest --owner dgcosenza
 | 69 | [`dgcosenza/postgresql`](https://hub.docker.com/r/dgcosenza/postgresql) | [`postgresql-docker`](https://github.com/dgcosenza/postgresql-docker) | `PostgreSQL` | Open-source | `18.7` | **2,008** |
 | 70 | [`dgcosenza/jellyfin`](https://hub.docker.com/r/dgcosenza/jellyfin) | [`jellyfin-docker`](https://github.com/dgcosenza/jellyfin-docker) | `GPL-2.0-only` | Open-source | `12.4` | **1,971** |
 | 71 | [`dgcosenza/binfmt`](https://hub.docker.com/r/dgcosenza/binfmt) | [`binfmt-docker`](https://github.com/dgcosenza/binfmt-docker) | `MIT AND GPL-2.0-only` | Open-source | `v11.1.4` | **1,502** |
-| 72 | [`dgcosenza/ignis`](https://hub.docker.com/r/dgcosenza/ignis) | [`ignis-docker`](https://github.com/dgcosenza/ignis-docker) | `MIT` | Open-source | `1.0.2` | **847** |
+| 72 | [`dgcosenza/ignis`](https://hub.docker.com/r/dgcosenza/ignis) | [`ignis-docker`](https://github.com/dgcosenza/ignis-docker) | `MIT` | Open-source | `1.0.3` | **847** |
 | 73 | [`dgcosenza/hugo`](https://hub.docker.com/r/dgcosenza/hugo) | [`hugo-docker`](https://github.com/dgcosenza/hugo-docker) | `Apache-2.0` | Open-source | `0.173.1` | **364** |
 | 74 | [`dgcosenza/vhs`](https://hub.docker.com/r/dgcosenza/vhs) | [`vhs-docker`](https://github.com/dgcosenza/vhs-docker) | `MIT` | Open-source | `2.0.1` | **256** |
 | 75 | [`dgcosenza/carbon`](https://hub.docker.com/r/dgcosenza/carbon) | [`carbon-docker`](https://github.com/dgcosenza/carbon-docker) | `MIT` | Open-source | `4.9.10` | **243** |
-| | **Total (75 OCI images)** | **67 repositories** | | **73 OSS · 2 wrappers** | **1,350+ signed releases** | **428,804+** |
+| 76 | [`dgcosenza/wormhole`](https://hub.docker.com/r/dgcosenza/wormhole) | [`wormhole-docker`](https://github.com/dgcosenza/wormhole-docker) | `MIT` | Open-source | `0.25.0` | **new** |
+| | **Total (76 OCI images)** | **68 repositories** | | **74 OSS · 2 wrappers** | **1,350+ signed releases** | **428,804+** |
 
-## Catalog Architecture - FNX Labs 75 Milestone Completed
+## Catalog Architecture - FNX Labs 76 OCI Images
 
-The FNX Labs catalog expanded to **67 repositories / 75 published OCI images**, adding `carbon-docker` (`dgcosenza/carbon` - hardened rootless Carbon `carbon.now.sh` source-code image generator on NGINX), `vhs-docker` (`dgcosenza/vhs` - source-built rootless Charmbracelet VHS terminal recorder in Go), `ignis-docker` (`dgcosenza/ignis` - hardened rootless categorized application dashboard forked from Flame-Revamped with built-in Midnight Dark Theme and uniform tile grid), `hugo-docker` (`dgcosenza/hugo` - source-built rootless Hugo `+withdeploy` + Dart Sass static site generator), and `binfmt-docker` (`dgcosenza/binfmt` - zero-OS `scratch`-based multi-arch `binfmt_misc` + static QEMU user-mode emulators) alongside the core open-source infrastructure repositories under identical zero-fixable-CVE, Cosign, SBOM, SLSA L3, and 3-registry parity standards:
+The FNX Labs catalog expanded to **68 repositories / 76 published OCI images**, adding `wormhole-docker` (`dgcosenza/wormhole` - hardened rootless Magic Wormhole PAKE-encrypted file transfer CLI), `carbon-docker` (`dgcosenza/carbon` - hardened rootless Carbon `carbon.now.sh` source-code image generator on NGINX), `vhs-docker` (`dgcosenza/vhs` - source-built rootless Charmbracelet VHS terminal recorder in Go), `ignis-docker` (`dgcosenza/ignis` - hardened rootless categorized application dashboard forked from Flame-Revamped with built-in Midnight Dark Theme and uniform tile grid), `hugo-docker` (`dgcosenza/hugo` - source-built rootless Hugo `+withdeploy` + Dart Sass static site generator), and `binfmt-docker` (`dgcosenza/binfmt` - zero-OS `scratch`-based multi-arch `binfmt_misc` + static QEMU user-mode emulators) alongside the core open-source infrastructure repositories under identical zero-fixable-CVE, Cosign, SBOM, SLSA L3, and 3-registry parity standards:
+
+- **Encrypted Transfer & Security Utilities:** `wormhole-docker` (Magic Wormhole PAKE-encrypted file transfer CLI), `pairdrop-docker` (local P2P file sharing), `wireguard-docker` (WireGuard VPN)
 
 - **Developer Media & Code Presentations:** `carbon-docker` (`carbon.now.sh` source-code image generator), `vhs-docker` (Charmbracelet VHS terminal recorder)
 - **Dashboards & Startpages:** `ignis-docker` (categorized application dashboard, built-in Midnight theme, 100% Flame drop-in compatible)
