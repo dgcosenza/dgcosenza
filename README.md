@@ -2,7 +2,7 @@
 
 [![FNX Labs](https://img.shields.io/badge/FNX%20Labs-fnxlabs.net.ar-00a8e8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/)
 [![Ko-fi (PayPal)](https://img.shields.io/badge/Ko--fi-PayPal%20%26%20Card-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/dgcosenza)
-[![Patreon](https://img.shields.io/badge/Patreon-dgcosenza-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/c/dgcosenza)
+[![Patreon](https://img.shields.io/badge/Patreon-dgcosenza-FF424D?logo=patreon&logoColor=white)](https://www.patreon.com/cw/dgcosenza)
 [![PayPal.Me](https://img.shields.io/badge/PayPal.Me-dgcosenza-00457C?logo=paypal&logoColor=white)](https://www.paypal.me/dgcosenza)
 [![Commercial SLA & Sprints](https://img.shields.io/badge/commercial%20SLA-FNX%20Labs-1d4ed8?logo=cloudflare&logoColor=white)](https://www.fnxlabs.net.ar/#services)
 [![Immutable Mirrors](https://img.shields.io/badge/immutable%20mirrors-12--24m%20retention-0ea5e9?logo=docker&logoColor=white)](https://dgcosenza.github.io/#commercial)
@@ -84,9 +84,9 @@ All public container repositories remain **MIT-licensed and free to pull forever
 
 ### Payment & Sponsorship Options (100% Async by Email - No Calls)
 
-- **PayPal / Card (Ko-fi, Patreon, PayPal.Me & USD Invoicing):** Sponsor directly via [**ko-fi.com/dgcosenza**](https://ko-fi.com/dgcosenza), [**patreon.com/c/dgcosenza**](https://www.patreon.com/c/dgcosenza), or [**paypal.me/dgcosenza**](https://www.paypal.me/dgcosenza), or pay Sprints and Retainers via direct PayPal USD invoice.
+- **PayPal / Card (Ko-fi, Patreon, PayPal.Me & USD Invoicing):** Sponsor directly via [**ko-fi.com/dgcosenza**](https://ko-fi.com/dgcosenza), [**patreon.com/cw/dgcosenza**](https://www.patreon.com/cw/dgcosenza), or [**paypal.me/dgcosenza**](https://www.paypal.me/dgcosenza), or pay Sprints and Retainers via direct PayPal USD invoice.
 - **Crypto (BNB Smart Chain - BEP20 only - USDC, USDT, BTC (BTCB), ADA):** `0x4B8b80F6718B3Fdf7a20B3F7884701877093EC51` *(send on BNB Smart Chain BEP20 network only; need a native BTC or native ADA address? Email `support@fnxlabs.net.ar`)*.
-- **Direct Inquiries & Profiles:** [**support@fnxlabs.net.ar**](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Commercial%20Support%20%26%20Sponsorship) · [**FNX Labs**](https://www.fnxlabs.net.ar/#services) · [**Container Catalog**](https://dgcosenza.github.io/#commercial) · [**danielcosenza.com**](https://danielcosenza.com/) · [**Ko-fi**](https://ko-fi.com/dgcosenza) · [**Patreon**](https://www.patreon.com/c/dgcosenza) · [**PayPal.Me**](https://www.paypal.me/dgcosenza) · [**YouTube**](https://www.youtube.com/@DanielGCosenza) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/) · [**X**](https://x.com/dgcosenza) · [**Reddit**](https://www.reddit.com/user/dgcosenza/) · [**Instagram**](https://www.instagram.com/dgcosenza/)
+- **Direct Inquiries & Profiles:** [**support@fnxlabs.net.ar**](mailto:support@fnxlabs.net.ar?subject=FNX%20Labs%20Commercial%20Support%20%26%20Sponsorship) · [**FNX Labs**](https://www.fnxlabs.net.ar/#services) · [**Container Catalog**](https://dgcosenza.github.io/#commercial) · [**danielcosenza.com**](https://danielcosenza.com/) · [**Ko-fi**](https://ko-fi.com/dgcosenza) · [**Patreon**](https://www.patreon.com/cw/dgcosenza) · [**PayPal.Me**](https://www.paypal.me/dgcosenza) · [**YouTube**](https://www.youtube.com/@DanielGCosenza) · [**LinkedIn**](https://www.linkedin.com/in/dgcosenza/) · [**X**](https://x.com/dgcosenza) · [**Reddit**](https://www.reddit.com/user/dgcosenza/) · [**Instagram**](https://www.instagram.com/dgcosenza/)
 
 ## Container Image Catalog
 
