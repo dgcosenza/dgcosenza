@@ -2,7 +2,7 @@
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
-This document consolidates machine-verifiable adoption, maintenance, and supply-chain security metrics across the public [FNX Labs Container Image Catalog](https://dgcosenza.github.io/). All figures below are derived directly from live public APIs (Docker Hub, GitHub Releases, OpenSSF Best Practices, OpenSSF Scorecard, and [`dgcosenza.github.io/catalog.json`](https://dgcosenza.github.io/catalog.json)).
+This document consolidates machine-verifiable adoption, maintenance, and supply-chain security metrics across the public [FNX Labs Container Image Catalog](https://catalog.fnxlabs.net.ar/). All figures below are derived directly from live public APIs (Docker Hub, GitHub Releases, OpenSSF Best Practices, OpenSSF Scorecard, and [`catalog.fnxlabs.net.ar/catalog.json`](https://catalog.fnxlabs.net.ar/catalog.json)).
 
 ## Verified Adoption & Security Snapshot (2026-12-27 UTC)
 
@@ -12,7 +12,7 @@ This document consolidates machine-verifiable adoption, maintenance, and supply-
 | Published OCI container images | **88** | Identical digests on Docker Hub, GHCR & GitLab (`88/88` 3-way verified) |
 | Cumulative Docker Hub pulls | **454,794+** | Live Docker Hub API sum across published images *(GHCR & GitLab pulls additional)* |
 | Signed GitHub Releases | **1,560+** | Release checksums + Cosign bundles + SPDX/CycloneDX SBOMs + SLSA L3 |
-| Daily CI automation | **80 / 80 repos** | Automated daily `--no-cache` multi-arch builds ([live status](https://dgcosenza.github.io/catalog.json)) |
+| Daily CI automation | **80 / 80 repos** | Automated daily `--no-cache` multi-arch builds ([live status](https://catalog.fnxlabs.net.ar/catalog.json)) |
 | Zero fixable CVEs (all severities) | **80 / 80 (100%)** | Blocking Trivy + Grype (on Syft SPDX SBOM) gates |
 | Cryptographic signing & SLSA L3 | **80 / 80 (100%)** | Keyless Sigstore Cosign OIDC + `actions/attest-build-provenance` |
 | OpenSSF Best Practices Passing | **80 / 80 (100%)** | Independently listed on `bestpractices.dev` |
@@ -24,7 +24,7 @@ This document consolidates machine-verifiable adoption, maintenance, and supply-
 Every repository in the catalog uses **MIT-licensed** packaging, automation, and security workflows while preserving upstream licenses and third-party notices (`LICENSE` + `THIRD-PARTY-NOTICES.md` + dual `packaging-MIT` / `upstream-<SPDX>` badges):
 
 - **Open-Source & Source-Available Upstream Images (86 / 88 images · 433,224+ Docker Hub pulls · 95.3%):** Built from official open-source and source-available upstream releases (`MIT`, `Apache-2.0`, `PostgreSQL`, `BSD-2-Clause`, `BSD-3-Clause`, `MPL-2.0`, `EUPL-1.2`, `LGPL-2.1-or-later`, `LGPL-3.0`, `GPL-2.0`, `GPL-3.0`, `AGPL-3.0`, `BUSL-1.1`).
-- **License-Compliant Proprietary-Runtime Wrappers (2 / 88 images · 21,570 Docker Hub pulls · 4.7%):** [`mssql-fts-docker`](https://github.com/dgcosenza/mssql-fts-docker) (`Proprietary-EULA`) and [`plex-docker`](https://github.com/dgcosenza/plex-docker) (`Proprietary-ToS`) are explicitly labeled as MIT-licensed packaging wrappers around proprietary vendor runtimes so users and auditors can distinguish them immediately from open-source upstream images (and filterable via the **Pure OSS** filter on [dgcosenza.github.io](https://dgcosenza.github.io/)).
+- **License-Compliant Proprietary-Runtime Wrappers (2 / 88 images · 21,570 Docker Hub pulls · 4.7%):** [`mssql-fts-docker`](https://github.com/dgcosenza/mssql-fts-docker) (`Proprietary-EULA`) and [`plex-docker`](https://github.com/dgcosenza/plex-docker) (`Proprietary-ToS`) are explicitly labeled as MIT-licensed packaging wrappers around proprietary vendor runtimes so users and auditors can distinguish them immediately from open-source upstream images (and filterable via the **Pure OSS** filter on [catalog.fnxlabs.net.ar](https://catalog.fnxlabs.net.ar/)).
 
 ## Engineering & Supply-Chain Governance Standards
 
@@ -40,7 +40,7 @@ Every published container repository enforces an identical automated verificatio
 
 ```bash
 # 1. Live catalog summary (JSON):
-curl -fsSL https://dgcosenza.github.io/catalog.json | jq '.summary'
+curl -fsSL https://catalog.fnxlabs.net.ar/catalog.json | jq '.summary'
 
 # 2. Live Docker Hub pull total across all published images:
 curl -fsSL "https://hub.docker.com/v2/repositories/dgcosenza/?page_size=100" \
